@@ -1,4 +1,3 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:music_player_app_mk/themes/theme_provider.dart';
 import 'package:provider/provider.dart';

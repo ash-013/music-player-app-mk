@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:music_player_app_mk/model/playlist_provider.dart';
 import 'package:music_player_app_mk/pages/home_page.dart';
 import 'package:music_player_app_mk/pages/settings_page.dart';
 import 'package:music_player_app_mk/themes/theme_provider.dart';
@@ -6,8 +7,11 @@ import 'package:provider/provider.dart';
 
 void main() {
   runApp(
-    ChangeNotifierProvider(
-      create: (_) => ThemeProvider(),
+    MultiProvider(
+      providers: [
+        ChangeNotifierProvider(create: (_) => ThemeProvider()),
+        ChangeNotifierProvider(create: (_) => PlaylistProvider()),
+      ],
       child: const MyApp(),
     ),
   );

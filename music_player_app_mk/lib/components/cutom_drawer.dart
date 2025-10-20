@@ -39,7 +39,7 @@ class CutomDrawer extends StatelessWidget {
                     radius: 45, // Slightly bigger avatar
                     backgroundColor: Theme.of(
                       context,
-                    ).colorScheme.surface.withOpacity(0.3),
+                    ).colorScheme.surface.withValues(alpha: 0.3),
                     child: Icon(
                       Icons.music_note,
                       size: 55,
